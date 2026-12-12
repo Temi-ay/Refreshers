@@ -4,12 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Grace -my corner of the internet</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Puritan:ital,wght@0,400;0,700;1,400;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="icon" href="icon.webp">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header class="hero">
         <h1>Hi, I'm Grace!</h1>
-        <p class="tagline">i make websites and games online</p>
+        <p class="tagline">I make websites and games online</p>
     </header>
 
     <main>
@@ -27,6 +31,28 @@
                 <li>Game Development</li>
                 <li>Sleeping</li>
             </ul>
+        </section>
+
+        <section class="fun-fact">
+            <button id="hidefact" class="icon-btn" type="button"
+                    aria-expanded="false" aria-controls="facts" aria-label="Show fun facts">
+                <img src="icon.webp" alt="" class="icon" width="48" height="48">
+            </button>
+
+            <div class="fact">
+                <h2>Fun Fact about Me</h2>
+                <p class="hint" id="hint">Click the icon to see them!</p>
+
+                <ul id="facts" hidden>
+                    <li>I like mangos</li>
+                    <li>I like chocolates 😋</li>
+                    <li>I was learning the piano, then quit</li>
+                    <li>I hate being the oldest child. Too much <strong>responsibility</strong></li>
+                    <li>I find it hard to stick with things</li>
+                    <li>I cry when I am angry</li>
+                    <li>My favourite thing is the Moon</li>
+                </ul>
+            </div>
         </section>
 
         <section class="card">
